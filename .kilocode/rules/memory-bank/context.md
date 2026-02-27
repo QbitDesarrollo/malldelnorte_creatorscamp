@@ -85,3 +85,4 @@ export async function GET() {
 | Date | Changes |
 |------|---------|
 | Initial | Template created with base setup |
+| 2026-02-27 | Built Creators Camp landing page for Mall del Norte — hero section, features, how-it-works steps, registration form with file upload, success state, and footer. Dark TikTok-inspired design (black + #fe2c55 red + #69c9d0 teal). |
