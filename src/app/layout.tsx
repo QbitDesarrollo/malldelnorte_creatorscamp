@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "Creators Camp — Mall del Norte",
+  description: "Inscribí a tu hijo/a en el Creators Camp de Mall del Norte. Aprenden a crear contenido real para TikTok con técnicas profesionales.",
 };
 
 export default function RootLayout({
